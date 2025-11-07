@@ -1,0 +1,245 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9f4ef;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ffb347;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 2.5em;
+}
+
+body > img {
+    display: block;
+    margin: 30px auto;
+    width: 15%;
+    border-radius: 10px;
+    border: 2px solid #ffb347;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+p {
+    width: 80%;
+    margin: 20px auto;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+ul {
+    width: 80%;
+    margin: 30px auto;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    background-color: #ffe5b4;
+    border-radius: 8px;
+}
+
+li {
+    list-style-type: none;
+    padding: 10px 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #e67e22;
+}
+
+footer {
+    background-color: #333;
+    color: #f4f4f4;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fff8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #ffb347;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #f0d8b4;
+}
+
+tr:nth-child(even) {
+    background-color: #fff0d9;
+}
+
+ol {
+    list-style: none;
+    padding: 0;
+    width: 85%;
+    margin: 30px auto;
+    counter-reset: count;
+}
+
+ol li {
+    counter-increment: count;
+    background-color: #fff8f0;
+    border-left: 6px solid #ffb347;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+ol li::before {
+    content: counter(count) ". ";
+    font-weight: bold;
+    color: #e67e22;
+    font-size: 1.2em;
+    margin-right: 8px;
+}
+
+ol li a {
+    font-weight: bold;
+    color: #e67e22;
+    text-decoration: none;
+}
+
+ol li a:hover {
+    text-decoration: underline;
+}
+
+ol p {
+    margin: 5px 0 0 25px;
+    line-height: 1.5;
+    color: #444;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 40px;
+    padding: 0;
+}
+
+ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+    background-color: #ffe5b4;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+ul li a:hover {
+    background-color: #ffb347;
+    color: white;
+}
+
+dl {
+    width: 90%;
+    margin: 20px auto;
+    background-color: #fff8f0;
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid #ffe6c7;
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+dt {
+    font-weight: 700;
+    color: #e67e22;
+    padding: 8px 0 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.05rem;
+}
+
+dt::before {
+    content: "◦";
+    color: #ffb347;
+    font-size: 0.95rem;
+    margin-right: 6px;
+}
+
+dd {
+    margin: 0 0 10px 1.5rem;
+    color: #5b4a3b;
+    line-height: 1.55;
+    font-size: 1rem;
+}
+
+@media (max-width: 480px) {
+    dl { padding: 12px; }
+    dt { font-size: 1rem; }
+    dd { font-size: 0.98rem; }
+}
+
+#slideshow {
+    text-align: center;
+    margin: 40px auto;
+}
+
+#slideshow h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+#slideshow img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: opacity 1s ease-in-out;
+}
+
+#quote-section {
+    text-align: center;
+    margin: 30px auto;
+    max-width: 600px;
+    font-style: italic;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#quote {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+#author {
+    font-size: 1em;
+    color: #555;
+}
